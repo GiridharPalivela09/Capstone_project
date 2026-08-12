@@ -1,0 +1,23 @@
+# Git
+.git
+.github
+.gitignore
+
+# Environments
+.venv
+venv
+ENV
+env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Database
+chroma_db/
+
+# IDE configurations
+.vscode/
+.idea/
